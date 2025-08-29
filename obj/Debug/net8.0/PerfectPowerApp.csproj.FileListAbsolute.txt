@@ -1,0 +1,14 @@
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\PerfectPowerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\PerfectPowerApp.AssemblyInfoInputs.cache
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\PerfectPowerApp.AssemblyInfo.cs
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\PerfectPowerApp.csproj.CoreCompileInputs.cache
+C:\Users\arman\source\repos\PerfectPowerApp\bin\Debug\net8.0\PerfectPowerApp.exe
+C:\Users\arman\source\repos\PerfectPowerApp\bin\Debug\net8.0\PerfectPowerApp.deps.json
+C:\Users\arman\source\repos\PerfectPowerApp\bin\Debug\net8.0\PerfectPowerApp.runtimeconfig.json
+C:\Users\arman\source\repos\PerfectPowerApp\bin\Debug\net8.0\PerfectPowerApp.dll
+C:\Users\arman\source\repos\PerfectPowerApp\bin\Debug\net8.0\PerfectPowerApp.pdb
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\PerfectPowerApp.dll
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\refint\PerfectPowerApp.dll
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\PerfectPowerApp.pdb
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\PerfectPowerApp.genruntimeconfig.cache
+C:\Users\arman\source\repos\PerfectPowerApp\obj\Debug\net8.0\ref\PerfectPowerApp.dll
